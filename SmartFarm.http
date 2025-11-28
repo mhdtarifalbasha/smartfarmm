@@ -1,0 +1,6 @@
+@SmartFarm_HostAddress = http://localhost:5174
+
+GET {{SmartFarm_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
